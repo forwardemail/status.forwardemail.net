@@ -6,14 +6,7 @@
       "createdAt": "2026-01-24T21:48:28.180Z",
       "lastUpdate": "2026-01-24T21:48:28.180Z",
       "resolvedAt": null
-    },
-    "apple-1000006004": {
-      "issueNumber": null,
-      "isResolved": true,
-      "createdAt": "2026-11-28T02:13:14.597Z",
-      "lastUpdate": null,
-      "resolvedAt": "2026-11-28T02:13:14.597Z"
     }
   },
-  "lastRun": "2026-12-05T01:45:31.738Z"
+  "lastRun": "2026-12-05T09:51:14.201Z"
 }
