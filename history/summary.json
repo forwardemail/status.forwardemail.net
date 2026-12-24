@@ -14,7 +14,7 @@
     "timeDay": 923,
     "timeWeek": 780,
     "timeMonth": 691,
-    "timeYear": 694,
+    "timeYear": 695,
     "dailyMinutesDown": {
       "2026-10-26": 10
     }
@@ -108,7 +108,7 @@
     "timeDay": 263,
     "timeWeek": 264,
     "timeMonth": 231,
-    "timeYear": 279,
+    "timeYear": 278,
     "dailyMinutesDown": {}
   },
   {
@@ -126,7 +126,7 @@
     "timeDay": 69,
     "timeWeek": 65,
     "timeMonth": 56,
-    "timeYear": 47,
+    "timeYear": 46,
     "dailyMinutesDown": {}
   },
   {
@@ -341,20 +341,19 @@
     "url": "smtp.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-forwardemail-net-25-i-pv4",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "73.76%",
-    "uptimeWeek": "89.69%",
-    "uptimeMonth": "97.63%",
-    "uptimeYear": "99.80%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "89.91%",
+    "uptimeMonth": "97.68%",
+    "uptimeYear": "99.81%",
     "time": 46,
-    "timeDay": 76,
-    "timeWeek": 65,
+    "timeDay": 66,
+    "timeWeek": 70,
     "timeMonth": 57,
     "timeYear": 46,
     "dailyMinutesDown": {
-      "2026-12-22": 1017,
-      "2026-12-23": 22
+      "2026-12-22": 1017
     }
   },
   {
@@ -362,22 +361,21 @@
     "url": "smtp.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-forwardemail-net-25-i-pv6",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "74.05%",
-    "uptimeWeek": "89.77%",
-    "uptimeMonth": "97.65%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "89.95%",
+    "uptimeMonth": "97.69%",
     "uptimeYear": "99.80%",
     "time": 46,
-    "timeDay": 75,
-    "timeWeek": 65,
+    "timeDay": 61,
+    "timeWeek": 68,
     "timeMonth": 56,
     "timeYear": 47,
     "dailyMinutesDown": {
       "2025-12-26": 15,
       "2026-01-11": 15,
-      "2026-12-22": 1013,
-      "2026-12-23": 18
+      "2026-12-22": 1013
     }
   },
   {
@@ -713,20 +711,19 @@
     "url": "mx1.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx1-forwardemail-net-25-i-pv4",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "74.33%",
-    "uptimeWeek": "89.84%",
-    "uptimeMonth": "97.66%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "89.99%",
+    "uptimeMonth": "97.70%",
     "uptimeYear": "99.81%",
     "time": 42,
-    "timeDay": 49,
-    "timeWeek": 53,
+    "timeDay": 58,
+    "timeWeek": 55,
     "timeMonth": 48,
     "timeYear": 42,
     "dailyMinutesDown": {
-      "2026-12-22": 1009,
-      "2026-12-23": 15
+      "2026-12-22": 1009
     }
   },
   {
@@ -734,20 +731,19 @@
     "url": "mx1.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx1-forwardemail-net-25-i-pv6",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "74.61%",
-    "uptimeWeek": "89.92%",
-    "uptimeMonth": "97.68%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "90.03%",
+    "uptimeMonth": "97.71%",
     "uptimeYear": "99.81%",
     "time": 42,
-    "timeDay": 76,
-    "timeWeek": 61,
-    "timeMonth": 52,
+    "timeDay": 56,
+    "timeWeek": 60,
+    "timeMonth": 51,
     "timeYear": 42,
     "dailyMinutesDown": {
-      "2026-12-22": 1005,
-      "2026-12-23": 11
+      "2026-12-22": 1005
     }
   },
   {
@@ -755,20 +751,19 @@
     "url": "mx2.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx2-forwardemail-net-25-i-pv4",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "74.89%",
-    "uptimeWeek": "90.00%",
-    "uptimeMonth": "97.70%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "90.07%",
+    "uptimeMonth": "97.72%",
     "uptimeYear": "99.81%",
     "time": 45,
-    "timeDay": 60,
-    "timeWeek": 45,
-    "timeMonth": 48,
+    "timeDay": 52,
+    "timeWeek": 44,
+    "timeMonth": 47,
     "timeYear": 44,
     "dailyMinutesDown": {
-      "2026-12-22": 1001,
-      "2026-12-23": 7
+      "2026-12-22": 1001
     }
   },
   {
@@ -776,20 +771,19 @@
     "url": "mx2.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx2-forwardemail-net-25-i-pv6",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "75.18%",
-    "uptimeWeek": "90.08%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "90.11%",
     "uptimeMonth": "97.72%",
     "uptimeYear": "99.81%",
     "time": 46,
-    "timeDay": 42,
-    "timeWeek": 29,
+    "timeDay": 41,
+    "timeWeek": 30,
     "timeMonth": 42,
     "timeYear": 46,
     "dailyMinutesDown": {
-      "2026-12-22": 997,
-      "2026-12-23": 3
+      "2026-12-22": 997
     }
   },
   {
