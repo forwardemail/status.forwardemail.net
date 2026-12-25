@@ -13,7 +13,7 @@
     "time": 949,
     "timeDay": 641,
     "timeWeek": 806,
-    "timeMonth": 705,
+    "timeMonth": 711,
     "timeYear": 696,
     "dailyMinutesDown": {
       "2026-10-26": 10
@@ -53,7 +53,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -71,7 +71,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -89,7 +89,7 @@
     "time": 47,
     "timeDay": 49,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -107,7 +107,7 @@
     "time": 299,
     "timeDay": 371,
     "timeWeek": 280,
-    "timeMonth": 238,
+    "timeMonth": 241,
     "timeYear": 279,
     "dailyMinutesDown": {}
   },
@@ -143,7 +143,7 @@
     "time": 47,
     "timeDay": 49,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -161,7 +161,7 @@
     "time": 47,
     "timeDay": 48,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 46,
     "dailyMinutesDown": {}
   },
@@ -197,7 +197,7 @@
     "time": 45,
     "timeDay": 49,
     "timeWeek": 64,
-    "timeMonth": 58,
+    "timeMonth": 60,
     "timeYear": 45,
     "dailyMinutesDown": {
       "2026-08-23": 356,
@@ -220,7 +220,7 @@
     "time": 46,
     "timeDay": 50,
     "timeWeek": 62,
-    "timeMonth": 55,
+    "timeMonth": 56,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -238,7 +238,7 @@
     "time": 46,
     "timeDay": 50,
     "timeWeek": 51,
-    "timeMonth": 51,
+    "timeMonth": 52,
     "timeYear": 45,
     "dailyMinutesDown": {
       "2025-12-26": 15
@@ -258,7 +258,7 @@
     "time": 49,
     "timeDay": 67,
     "timeWeek": 69,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 50,
     "dailyMinutesDown": {
       "2026-04-24": 19
@@ -296,7 +296,7 @@
     "time": 46,
     "timeDay": 67,
     "timeWeek": 55,
-    "timeMonth": 54,
+    "timeMonth": 55,
     "timeYear": 46,
     "dailyMinutesDown": {}
   },
@@ -314,7 +314,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 63,
-    "timeMonth": 55,
+    "timeMonth": 56,
     "timeYear": 46,
     "dailyMinutesDown": {}
   },
@@ -332,7 +332,7 @@
     "time": 46,
     "timeDay": 50,
     "timeWeek": 62,
-    "timeMonth": 56,
+    "timeMonth": 57,
     "timeYear": 45,
     "dailyMinutesDown": {}
   },
@@ -341,21 +341,21 @@
     "url": "smtp.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-forwardemail-net-25-i-pv4",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "78.89%",
-    "uptimeWeek": "86.89%",
-    "uptimeMonth": "96.98%",
-    "uptimeYear": "99.75%",
+    "status": "up",
+    "uptime": "99.88%",
+    "uptimeDay": "51.77%",
+    "uptimeWeek": "83.02%",
+    "uptimeMonth": "96.09%",
+    "uptimeYear": "99.67%",
     "time": 46,
-    "timeDay": 48,
-    "timeWeek": 67,
+    "timeDay": 37,
+    "timeWeek": 63,
     "timeMonth": 59,
     "timeYear": 47,
     "dailyMinutesDown": {
       "2026-12-22": 1017,
       "2026-12-24": 248,
-      "2026-12-25": 56
+      "2026-12-25": 446
     }
   },
   {
@@ -363,23 +363,23 @@
     "url": "smtp.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-forwardemail-net-25-i-pv6",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "79.46%",
-    "uptimeWeek": "87.02%",
-    "uptimeMonth": "97.01%",
-    "uptimeYear": "99.75%",
+    "status": "up",
+    "uptime": "99.88%",
+    "uptimeDay": "52.34%",
+    "uptimeWeek": "83.14%",
+    "uptimeMonth": "96.12%",
+    "uptimeYear": "99.67%",
     "time": 46,
-    "timeDay": 57,
-    "timeWeek": 61,
+    "timeDay": 43,
+    "timeWeek": 57,
     "timeMonth": 56,
-    "timeYear": 47,
+    "timeYear": 46,
     "dailyMinutesDown": {
       "2025-12-26": 15,
       "2026-01-11": 15,
       "2026-12-22": 1013,
       "2026-12-24": 244,
-      "2026-12-25": 52
+      "2026-12-25": 442
     }
   },
   {
@@ -414,7 +414,7 @@
     "time": 48,
     "timeDay": 50,
     "timeWeek": 52,
-    "timeMonth": 55,
+    "timeMonth": 56,
     "timeYear": 48,
     "dailyMinutesDown": {}
   },
@@ -432,7 +432,7 @@
     "time": 46,
     "timeDay": 50,
     "timeWeek": 65,
-    "timeMonth": 54,
+    "timeMonth": 56,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -486,7 +486,7 @@
     "time": 46,
     "timeDay": 49,
     "timeWeek": 65,
-    "timeMonth": 56,
+    "timeMonth": 58,
     "timeYear": 46,
     "dailyMinutesDown": {}
   },
@@ -504,7 +504,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -522,7 +522,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -540,7 +540,7 @@
     "time": 47,
     "timeDay": 49,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 46,
     "dailyMinutesDown": {}
   },
@@ -558,7 +558,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -576,7 +576,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -630,7 +630,7 @@
     "time": 47,
     "timeDay": 49,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -688,7 +688,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -715,21 +715,21 @@
     "url": "mx1.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx1-forwardemail-net-25-i-pv4",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "79.98%",
-    "uptimeWeek": "87.13%",
-    "uptimeMonth": "97.04%",
-    "uptimeYear": "99.75%",
+    "status": "up",
+    "uptime": "99.88%",
+    "uptimeDay": "52.90%",
+    "uptimeWeek": "83.26%",
+    "uptimeMonth": "96.15%",
+    "uptimeYear": "99.68%",
     "time": 42,
-    "timeDay": 63,
-    "timeWeek": 52,
-    "timeMonth": 50,
+    "timeDay": 69,
+    "timeWeek": 54,
+    "timeMonth": 52,
     "timeYear": 42,
     "dailyMinutesDown": {
       "2026-12-22": 1009,
       "2026-12-24": 240,
-      "2026-12-25": 48
+      "2026-12-25": 438
     }
   },
   {
@@ -737,21 +737,21 @@
     "url": "mx1.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx1-forwardemail-net-25-i-pv6",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "80.55%",
-    "uptimeWeek": "87.25%",
-    "uptimeMonth": "97.07%",
-    "uptimeYear": "99.76%",
+    "status": "up",
+    "uptime": "99.88%",
+    "uptimeDay": "53.47%",
+    "uptimeWeek": "83.38%",
+    "uptimeMonth": "96.18%",
+    "uptimeYear": "99.68%",
     "time": 42,
-    "timeDay": 53,
-    "timeWeek": 54,
-    "timeMonth": 52,
+    "timeDay": 62,
+    "timeWeek": 57,
+    "timeMonth": 54,
     "timeYear": 42,
     "dailyMinutesDown": {
       "2026-12-22": 1005,
       "2026-12-24": 236,
-      "2026-12-25": 44
+      "2026-12-25": 434
     }
   },
   {
@@ -759,21 +759,21 @@
     "url": "mx2.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx2-forwardemail-net-25-i-pv4",
-    "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "81.12%",
-    "uptimeWeek": "87.37%",
-    "uptimeMonth": "97.09%",
-    "uptimeYear": "99.76%",
+    "status": "up",
+    "uptime": "99.89%",
+    "uptimeDay": "54.04%",
+    "uptimeWeek": "83.51%",
+    "uptimeMonth": "96.20%",
+    "uptimeYear": "99.68%",
     "time": 45,
-    "timeDay": 10,
-    "timeWeek": 42,
+    "timeDay": 25,
+    "timeWeek": 43,
     "timeMonth": 47,
     "timeYear": 44,
     "dailyMinutesDown": {
       "2026-12-22": 1001,
       "2026-12-24": 232,
-      "2026-12-25": 40
+      "2026-12-25": 430
     }
   },
   {
@@ -781,21 +781,21 @@
     "url": "mx2.forwardemail.net",
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx2-forwardemail-net-25-i-pv6",
-    "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "81.69%",
-    "uptimeWeek": "87.50%",
-    "uptimeMonth": "97.12%",
-    "uptimeYear": "99.76%",
+    "status": "up",
+    "uptime": "99.89%",
+    "uptimeDay": "54.61%",
+    "uptimeWeek": "83.63%",
+    "uptimeMonth": "96.23%",
+    "uptimeYear": "99.69%",
     "time": 47,
-    "timeDay": 48,
-    "timeWeek": 40,
+    "timeDay": 51,
+    "timeWeek": 42,
     "timeMonth": 44,
     "timeYear": 46,
     "dailyMinutesDown": {
       "2026-12-22": 997,
       "2026-12-24": 228,
-      "2026-12-25": 36
+      "2026-12-25": 426
     }
   },
   {
@@ -812,7 +812,7 @@
     "time": 47,
     "timeDay": 49,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -830,7 +830,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -848,7 +848,7 @@
     "time": 47,
     "timeDay": 51,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -866,7 +866,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -884,7 +884,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -902,7 +902,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -920,7 +920,7 @@
     "time": 47,
     "timeDay": 49,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -938,7 +938,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -948,11 +948,11 @@
     "icon": "https://raw.githubusercontent.com/breejs/bree/master/favicon.ico",
     "slug": "bree-forwardemail-net",
     "status": "up",
-    "uptime": "99.94%",
-    "uptimeDay": "95.94%",
-    "uptimeWeek": "99.42%",
-    "uptimeMonth": "99.87%",
-    "uptimeYear": "99.82%",
+    "uptime": "99.93%",
+    "uptimeDay": "92.30%",
+    "uptimeWeek": "98.32%",
+    "uptimeMonth": "99.61%",
+    "uptimeYear": "99.80%",
     "time": 47,
     "timeDay": 53,
     "timeWeek": 66,
@@ -962,7 +962,8 @@
       "2026-09-15": 193,
       "2026-09-16": 356,
       "2026-09-17": 355,
-      "2026-12-24": 58
+      "2026-12-24": 58,
+      "2026-12-25": 111
     }
   },
   {
@@ -979,7 +980,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
@@ -997,7 +998,7 @@
     "time": 48,
     "timeDay": 49,
     "timeWeek": 65,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {
       "2026-02-21": 17,
@@ -1018,7 +1019,7 @@
     "time": 47,
     "timeDay": 50,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {
       "2026-11-12": 9
@@ -1038,7 +1039,7 @@
     "time": 47,
     "timeDay": 51,
     "timeWeek": 66,
-    "timeMonth": 57,
+    "timeMonth": 58,
     "timeYear": 47,
     "dailyMinutesDown": {}
   },
