@@ -342,21 +342,17 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-forwardemail-net-25-i-pv4",
     "status": "up",
-    "uptime": "99.88%",
-    "uptimeDay": "51.77%",
-    "uptimeWeek": "83.02%",
-    "uptimeMonth": "96.09%",
-    "uptimeYear": "99.67%",
+    "uptime": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 46,
-    "timeDay": 37,
+    "timeDay": 33,
     "timeWeek": 63,
     "timeMonth": 59,
     "timeYear": 47,
-    "dailyMinutesDown": {
-      "2026-12-22": 1017,
-      "2026-12-24": 248,
-      "2026-12-25": 446
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "smtp.forwardemail.net:25 (IPv6)",
@@ -364,22 +360,19 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-forwardemail-net-25-i-pv6",
     "status": "up",
-    "uptime": "99.88%",
-    "uptimeDay": "52.34%",
-    "uptimeWeek": "83.14%",
-    "uptimeMonth": "96.12%",
-    "uptimeYear": "99.67%",
+    "uptime": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.99%",
     "time": 46,
-    "timeDay": 43,
+    "timeDay": 42,
     "timeWeek": 57,
     "timeMonth": 56,
     "timeYear": 46,
     "dailyMinutesDown": {
       "2025-12-26": 15,
-      "2026-01-11": 15,
-      "2026-12-22": 1013,
-      "2026-12-24": 244,
-      "2026-12-25": 442
+      "2026-01-11": 15
     }
   },
   {
@@ -716,21 +709,17 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx1-forwardemail-net-25-i-pv4",
     "status": "up",
-    "uptime": "99.88%",
-    "uptimeDay": "52.90%",
-    "uptimeWeek": "83.26%",
-    "uptimeMonth": "96.15%",
-    "uptimeYear": "99.68%",
+    "uptime": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 42,
-    "timeDay": 69,
+    "timeDay": 71,
     "timeWeek": 54,
     "timeMonth": 52,
     "timeYear": 42,
-    "dailyMinutesDown": {
-      "2026-12-22": 1009,
-      "2026-12-24": 240,
-      "2026-12-25": 438
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "mx1.forwardemail.net:25 (IPv6)",
@@ -738,21 +727,17 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx1-forwardemail-net-25-i-pv6",
     "status": "up",
-    "uptime": "99.88%",
-    "uptimeDay": "53.47%",
-    "uptimeWeek": "83.38%",
-    "uptimeMonth": "96.18%",
-    "uptimeYear": "99.68%",
+    "uptime": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 42,
-    "timeDay": 62,
+    "timeDay": 71,
     "timeWeek": 57,
     "timeMonth": 54,
     "timeYear": 42,
-    "dailyMinutesDown": {
-      "2026-12-22": 1005,
-      "2026-12-24": 236,
-      "2026-12-25": 434
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "mx2.forwardemail.net:25 (IPv4)",
@@ -760,21 +745,17 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx2-forwardemail-net-25-i-pv4",
     "status": "up",
-    "uptime": "99.89%",
-    "uptimeDay": "54.04%",
-    "uptimeWeek": "83.51%",
-    "uptimeMonth": "96.20%",
-    "uptimeYear": "99.68%",
+    "uptime": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 45,
-    "timeDay": 25,
+    "timeDay": 35,
     "timeWeek": 43,
     "timeMonth": 47,
     "timeYear": 44,
-    "dailyMinutesDown": {
-      "2026-12-22": 1001,
-      "2026-12-24": 232,
-      "2026-12-25": 430
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "mx2.forwardemail.net:25 (IPv6)",
@@ -782,21 +763,17 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "mx2-forwardemail-net-25-i-pv6",
     "status": "up",
-    "uptime": "99.89%",
-    "uptimeDay": "54.61%",
-    "uptimeWeek": "83.63%",
-    "uptimeMonth": "96.23%",
-    "uptimeYear": "99.69%",
+    "uptime": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 47,
-    "timeDay": 51,
+    "timeDay": 53,
     "timeWeek": 42,
     "timeMonth": 44,
     "timeYear": 46,
-    "dailyMinutesDown": {
-      "2026-12-22": 997,
-      "2026-12-24": 228,
-      "2026-12-25": 426
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "caldav.forwardemail.net:443 (IPv4)",
@@ -948,11 +925,11 @@
     "icon": "https://raw.githubusercontent.com/breejs/bree/master/favicon.ico",
     "slug": "bree-forwardemail-net",
     "status": "up",
-    "uptime": "99.93%",
-    "uptimeDay": "92.30%",
-    "uptimeWeek": "98.32%",
-    "uptimeMonth": "99.61%",
-    "uptimeYear": "99.80%",
+    "uptime": "99.94%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.83%",
     "time": 47,
     "timeDay": 53,
     "timeWeek": 66,
@@ -961,9 +938,7 @@
     "dailyMinutesDown": {
       "2026-09-15": 193,
       "2026-09-16": 356,
-      "2026-09-17": 355,
-      "2026-12-24": 58,
-      "2026-12-25": 111
+      "2026-09-17": 355
     }
   },
   {
