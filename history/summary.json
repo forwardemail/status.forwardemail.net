@@ -342,18 +342,16 @@
     "slug": "smtp-forwardemail-net-25-i-pv4",
     "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "98.48%",
-    "uptimeWeek": "99.78%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 47,
     "timeDay": 45,
     "timeWeek": 60,
     "timeMonth": 59,
     "timeYear": 47,
-    "dailyMinutesDown": {
-      "2026-12-29": 22
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "smtp.forwardemail.net:25 (IPv6)",
@@ -361,19 +359,18 @@
     "icon": "https://raw.githubusercontent.com/forwardemail/forwardemail.net/master/assets/img/favicon.ico",
     "slug": "smtp-forwardemail-net-25-i-pv6",
     "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "98.77%",
-    "uptimeWeek": "99.82%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "99.99%",
+    "uptime": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 46,
     "timeDay": 45,
     "timeWeek": 55,
     "timeMonth": 57,
     "timeYear": 47,
     "dailyMinutesDown": {
-      "2026-01-11": 15,
-      "2026-12-29": 18
+      "2026-01-11": 15
     }
   },
   {
@@ -711,18 +708,16 @@
     "slug": "mx1-forwardemail-net-25-i-pv4",
     "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "99.00%",
-    "uptimeWeek": "99.86%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 42,
     "timeDay": 65,
     "timeWeek": 54,
     "timeMonth": 52,
     "timeYear": 42,
-    "dailyMinutesDown": {
-      "2026-12-29": 14
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "mx1.forwardemail.net:25 (IPv6)",
@@ -731,18 +726,16 @@
     "slug": "mx1-forwardemail-net-25-i-pv6",
     "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "99.29%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 43,
     "timeDay": 65,
     "timeWeek": 60,
     "timeMonth": 57,
     "timeYear": 42,
-    "dailyMinutesDown": {
-      "2026-12-29": 10
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "mx2.forwardemail.net:25 (IPv4)",
@@ -751,18 +744,16 @@
     "slug": "mx2-forwardemail-net-25-i-pv4",
     "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "99.57%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 44,
     "timeDay": 7,
     "timeWeek": 39,
     "timeMonth": 46,
     "timeYear": 44,
-    "dailyMinutesDown": {
-      "2026-12-29": 6
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "mx2.forwardemail.net:25 (IPv6)",
@@ -771,8 +762,8 @@
     "slug": "mx2-forwardemail-net-25-i-pv6",
     "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 47,
@@ -780,9 +771,7 @@
     "timeWeek": 48,
     "timeMonth": 46,
     "timeYear": 46,
-    "dailyMinutesDown": {
-      "2026-12-29": 2
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "caldav.forwardemail.net:443 (IPv4)",
